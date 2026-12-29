@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4e202d">
+<meta name="robots" content="noindex,nofollow">
+<title>Твой ход</title>
+<meta name="description" content="Новогоднее приглашение для двоих">
+<link rel="stylesheet" href="style.css">
+<script defer src="puzzle.js"></script>
+<script defer src="main.js"></script>
+</head>
+<body>
+<main class="envelope">
+<section class="paper" aria-label="Новогоднее приглашение">
+  <div class="intro-heading" id="heading">
+    <p class="eyebrow">НЕБОЛЬШОЙ ЭНДШПИЛЬ</p>
+    <h1>Твой ход<span>.</span></h1>
+    <p class="objective">Белые начинают и ставят мат в три хода.</p>
+  </div>
+  <section class="game" id="game" aria-label="Шахматная задача">
+    <div class="board-frame">
+      <div class="board" id="board" aria-label="Шахматное поле"></div>
+      <div class="promotion" id="promotion" hidden role="dialog" aria-modal="true" aria-labelledby="promotion-title">
+        <div class="promotion-inner">
+          <h3 id="promotion-title">В кого превратить пешку?</h3>
+          <div class="promotion-choices" id="promotion-choices"></div>
+          <button class="link-button" id="cancel-promotion" type="button">Отмена</button>
+        </div>
+      </div>
+    </div>
+    <div class="board-caption">
+      <div class="turn"><span id="turn-dot" class="turn-dot"></span><span id="turn-label">Твой ход</span></div>
+      <div id="move-count" class="move-count" aria-live="polite">Ход 1 из 3</div>
+    </div>
+    <div class="notation" id="notation" aria-label="Запись партии"></div>
+  </section>
+  <section class="controls" id="controls" aria-label="Управление задачей">
+    <p class="status" id="status" aria-live="polite">Выбери фигуру и клетку назначения.</p>
+    <div class="action-row">
+      <button id="hint" class="outline" type="button">Подсказка</button>
+      <button id="restart" class="outline" type="button">Сначала</button>
+    </div>
+    <button id="skip" class="link-button skip" type="button">Открыть подарок без решения</button>
+  </section>
+  <section class="reveal" id="reveal" hidden>
+    <p class="eyebrow" id="result">НАШЕ СВИДАНИЕ</p>
+    <h2 tabindex="-1" id="reveal-title">Создадим<br>свою партию<span>.</span></h2>
+    <p class="reveal-lead">Приглашаю тебя на мастер-класс по лепке шахмат из глины.</p>
+    <div class="date" aria-label="4 января 2027 года, 18 часов">
+      <div><strong>4 января</strong><small>2027</small></div>
+      <span class="date-divider" aria-hidden="true"></span>
+      <div><strong>18:00</strong><small>Ты и я</small></div>
+    </div>
+    <p class="closing">С Новым годом!</p>
+    <button class="link-button" id="replay" type="button">Решить эндшпиль ещё раз</button>
+  </section>
+  <footer class="paper-bottom"><span></span><span class="heart" aria-hidden="true">♡</span><span></span></footer>
+</section>
+</main>
+</body>
+</html>
